@@ -1,0 +1,15 @@
+python-dotenv
+huggingface_hub
+google-generativeai
+transformers
+sentence-transformers
+sentencepiece
+protobuf
+bitsandbytes
+numpy
+scikit-learn
+matplotlib
+seaborn
+torch
+rich
+pandas
